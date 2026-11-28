@@ -5,10 +5,8 @@ import { HangmanWord } from "./HangmanWord";
 import { HangmanKeyboard } from "./HangmanKeyboard";
 
 function App() {
-  const [wordToGuess, setWordToGuess] = useState<string>(
-    words[Math.floor(Math.random() * words.length)].toUpperCase(),
-  );
-
+  const wordToGuess =
+    words[Math.floor(Math.random() * words.length)].toUpperCase();
   const [guessedLetters, setGuessedLetters] = useState<string[]>([]);
   const [triesLeft, setTriesLeft] = useState<number>(6);
   const [won, setWon] = useState<boolean>(false);

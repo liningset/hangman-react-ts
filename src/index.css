@@ -20,6 +20,7 @@ main {
   flex-direction: column;
   align-items: center;
   gap: 2rem;
+  scale: 0.7;
 }
 
 .lose-win-text {
